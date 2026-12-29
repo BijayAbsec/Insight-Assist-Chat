@@ -1,0 +1,37 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# .NET build output and tooling
+**/bin/
+**/obj/
+**/TestResults/
+.nuget/
+artifacts/
+*.userprefs
+*.snupkg
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+**/coverage/
+.npm/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp

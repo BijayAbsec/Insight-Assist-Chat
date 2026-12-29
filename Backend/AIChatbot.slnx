@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AIChatbot.API/AIChatbot.API.csproj" />
+  <Project Path="AIChatbot.Application/AIChatbot.Application.csproj" />
+  <Project Path="AIChatbot.Domain/AIChatbot.Domain.csproj" />
+  <Project Path="AIChatbot.Infrastructure/AIChatbot.Infrastructure.csproj" />
+</Solution>

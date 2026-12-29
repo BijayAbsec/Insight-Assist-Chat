@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Insight-Assist\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B0425FF-7844-44E9-3FF1-15AD840F9E15}|AIChatbot.Infrastructure\\AIChatbot.Infrastructure.csproj|d:\\insight-assist\\backend\\aichatbot.infrastructure\\migrations\\20261228204343_addconversationbranches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B0425FF-7844-44E9-3FF1-15AD840F9E15}|AIChatbot.Infrastructure\\AIChatbot.Infrastructure.csproj|solutionrelative:aichatbot.infrastructure\\migrations\\20261228204343_addconversationbranches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C99C71-DE1E-7E7D-95E4-680F38CA3E3A}|AIChatbot.Domain\\AIChatbot.Domain.csproj|d:\\insight-assist\\backend\\aichatbot.domain\\aichatbot.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{88C99C71-DE1E-7E7D-95E4-680F38CA3E3A}|AIChatbot.Domain\\AIChatbot.Domain.csproj|solutionrelative:aichatbot.domain\\aichatbot.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261228204343_AddConversationBranches.cs",
+              "DocumentMoniker": "D:\\Insight-Assist\\Backend\\AIChatbot.Infrastructure\\Migrations\\20261228204343_AddConversationBranches.cs",
+              "RelativeDocumentMoniker": "AIChatbot.Infrastructure\\Migrations\\20261228204343_AddConversationBranches.cs",
+              "ToolTip": "D:\\Insight-Assist\\Backend\\AIChatbot.Infrastructure\\Migrations\\20261228204343_AddConversationBranches.cs",
+              "RelativeToolTip": "AIChatbot.Infrastructure\\Migrations\\20261228204343_AddConversationBranches.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T20:46:12.324Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AIChatbot.Domain",
+              "DocumentMoniker": "D:\\Insight-Assist\\Backend\\AIChatbot.Domain\\AIChatbot.Domain.csproj",
+              "RelativeDocumentMoniker": "AIChatbot.Domain\\AIChatbot.Domain.csproj",
+              "ToolTip": "D:\\Insight-Assist\\Backend\\AIChatbot.Domain\\AIChatbot.Domain.csproj",
+              "RelativeToolTip": "AIChatbot.Domain\\AIChatbot.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-28T20:22:40.504Z",
+              "OwnerCaption": "AIChatbot.Domain"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
